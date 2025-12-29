@@ -1,4 +1,4 @@
-module github.com/pufferffish/wireproxy
+module github.com/whyvl/wireproxy
 
 go 1.25
 

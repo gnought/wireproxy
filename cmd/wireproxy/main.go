@@ -12,9 +12,10 @@ import (
 	"strconv"
 	"syscall"
 
-	"github.com/akamensky/argparse"
 	"github.com/landlock-lsm/go-landlock/landlock"
-	"github.com/pufferffish/wireproxy"
+	"github.com/whyvl/wireproxy"
+
+	"github.com/akamensky/argparse"
 	"golang.zx2c4.com/wireguard/device"
 	"suah.dev/protect"
 )
