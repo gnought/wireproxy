@@ -1,8 +1,6 @@
 module github.com/pufferffish/wireproxy
 
-go 1.21.1
-
-toolchain go1.21.6
+go 1.25
 
 require (
 	github.com/MakeNowJust/heredoc/v2 v2.0.1
